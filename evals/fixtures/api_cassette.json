@@ -1,0 +1,4993 @@
+{
+ "GET /api/v1/countries?": {
+  "json": {
+   "countries": [
+    {
+     "code": "DZ",
+     "flag": "🇩🇿",
+     "name": "Algeria",
+     "pep_count": 1030,
+     "region": "North"
+    },
+    {
+     "code": "AO",
+     "flag": "🇦🇴",
+     "name": "Angola",
+     "pep_count": 1117,
+     "region": "Central"
+    },
+    {
+     "code": "BJ",
+     "flag": "🇧🇯",
+     "name": "Benin",
+     "pep_count": 819,
+     "region": "West"
+    },
+    {
+     "code": "BW",
+     "flag": "🇧🇼",
+     "name": "Botswana",
+     "pep_count": 272,
+     "region": "Southern"
+    },
+    {
+     "code": "BF",
+     "flag": "🇧🇫",
+     "name": "Burkina Faso",
+     "pep_count": 683,
+     "region": "West"
+    },
+    {
+     "code": "BI",
+     "flag": "🇧🇮",
+     "name": "Burundi",
+     "pep_count": 636,
+     "region": "East"
+    },
+    {
+     "code": "CM",
+     "flag": "🇨🇲",
+     "name": "Cameroon",
+     "pep_count": 2573,
+     "region": "Central"
+    },
+    {
+     "code": "CV",
+     "flag": "🇨🇻",
+     "name": "Cape Verde",
+     "pep_count": 162,
+     "region": "West"
+    },
+    {
+     "code": "CF",
+     "flag": "🇨🇫",
+     "name": "Central African Republic",
+     "pep_count": 1020,
+     "region": "Central"
+    },
+    {
+     "code": "TD",
+     "flag": "🇹🇩",
+     "name": "Chad",
+     "pep_count": 1050,
+     "region": "Central"
+    },
+    {
+     "code": "KM",
+     "flag": "🇰🇲",
+     "name": "Comoros",
+     "pep_count": 155,
+     "region": "East"
+    },
+    {
+     "code": "CG",
+     "flag": "🇨🇬",
+     "name": "Congo (Brazzaville)",
+     "pep_count": 1021,
+     "region": "Central"
+    },
+    {
+     "code": "CI",
+     "flag": "🇨🇮",
+     "name": "Cote d'Ivoire",
+     "pep_count": 715,
+     "region": "West"
+    },
+    {
+     "code": "CD",
+     "flag": "🇨🇩",
+     "name": "DR Congo",
+     "pep_count": 3114,
+     "region": "Central"
+    },
+    {
+     "code": "DJ",
+     "flag": "🇩🇯",
+     "name": "Djibouti",
+     "pep_count": 214,
+     "region": "East"
+    },
+    {
+     "code": "EG",
+     "flag": "🇪🇬",
+     "name": "Egypt",
+     "pep_count": 1966,
+     "region": "North"
+    },
+    {
+     "code": "GQ",
+     "flag": "🇬🇶",
+     "name": "Equatorial Guinea",
+     "pep_count": 847,
+     "region": "Central"
+    },
+    {
+     "code": "ER",
+     "flag": "🇪🇷",
+     "name": "Eritrea",
+     "pep_count": 119,
+     "region": "East"
+    },
+    {
+     "code": "SZ",
+     "flag": "🇸🇿",
+     "name": "Eswatini",
+     "pep_count": 145,
+     "region": "Southern"
+    },
+    {
+     "code": "ET",
+     "flag": "🇪🇹",
+     "name": "Ethiopia",
+     "pep_count": 1335,
+     "region": "East"
+    },
+    {
+     "code": "GA",
+     "flag": "🇬🇦",
+     "name": "Gabon",
+     "pep_count": 724,
+     "region": "Central"
+    },
+    {
+     "code": "GM",
+     "flag": "🇬🇲",
+     "name": "Gambia",
+     "pep_count": 874,
+     "region": "West"
+    },
+    {
+     "code": "GH",
+     "flag": "🇬🇭",
+     "name": "Ghana",
+     "pep_count": 2778,
+     "region": "West"
+    },
+    {
+     "code": "GN",
+     "flag": "🇬🇳",
+     "name": "Guinea",
+     "pep_count": 863,
+     "region": "West"
+    },
+    {
+     "code": "GW",
+     "flag": "🇬🇼",
+     "name": "Guinea-Bissau",
+     "pep_count": 325,
+     "region": "West"
+    },
+    {
+     "code": "KE",
+     "flag": "🇰🇪",
+     "name": "Kenya",
+     "pep_count": 1705,
+     "region": "East"
+    },
+    {
+     "code": "LS",
+     "flag": "🇱🇸",
+     "name": "Lesotho",
+     "pep_count": 277,
+     "region": "Southern"
+    },
+    {
+     "code": "LR",
+     "flag": "🇱🇷",
+     "name": "Liberia",
+     "pep_count": 480,
+     "region": "West"
+    },
+    {
+     "code": "LY",
+     "flag": "🇱🇾",
+     "name": "Libya",
+     "pep_count": 402,
+     "region": "North"
+    },
+    {
+     "code": "MG",
+     "flag": "🇲🇬",
+     "name": "Madagascar",
+     "pep_count": 571,
+     "region": "East"
+    },
+    {
+     "code": "MW",
+     "flag": "🇲🇼",
+     "name": "Malawi",
+     "pep_count": 669,
+     "region": "Southern"
+    },
+    {
+     "code": "ML",
+     "flag": "🇲🇱",
+     "name": "Mali",
+     "pep_count": 608,
+     "region": "West"
+    },
+    {
+     "code": "MR",
+     "flag": "🇲🇷",
+     "name": "Mauritania",
+     "pep_count": 574,
+     "region": "West"
+    },
+    {
+     "code": "MU",
+     "flag": "🇲🇺",
+     "name": "Mauritius",
+     "pep_count": 166,
+     "region": "East"
+    },
+    {
+     "code": "MA",
+     "flag": "🇲🇦",
+     "name": "Morocco",
+     "pep_count": 1268,
+     "region": "North"
+    },
+    {
+     "code": "MZ",
+     "flag": "🇲🇿",
+     "name": "Mozambique",
+     "pep_count": 1263,
+     "region": "East"
+    },
+    {
+     "code": "NA",
+     "flag": "🇳🇦",
+     "name": "Namibia",
+     "pep_count": 494,
+     "region": "Southern"
+    },
+    {
+     "code": "NE",
+     "flag": "🇳🇪",
+     "name": "Niger",
+     "pep_count": 714,
+     "region": "West"
+    },
+    {
+     "code": "NG",
+     "flag": "🇳🇬",
+     "name": "Nigeria",
+     "pep_count": 4063,
+     "region": "West"
+    },
+    {
+     "code": "RW",
+     "flag": "🇷🇼",
+     "name": "Rwanda",
+     "pep_count": 500,
+     "region": "East"
+    },
+    {
+     "code": "ST",
+     "flag": "🇸🇹",
+     "name": "Sao Tome & Principe",
+     "pep_count": 159,
+     "region": "Central"
+    },
+    {
+     "code": "SN",
+     "flag": "🇸🇳",
+     "name": "Senegal",
+     "pep_count": 775,
+     "region": "West"
+    },
+    {
+     "code": "SC",
+     "flag": "🇸🇨",
+     "name": "Seychelles",
+     "pep_count": 106,
+     "region": "East"
+    },
+    {
+     "code": "SL",
+     "flag": "🇸🇱",
+     "name": "Sierra Leone",
+     "pep_count": 522,
+     "region": "West"
+    },
+    {
+     "code": "SO",
+     "flag": "🇸🇴",
+     "name": "Somalia",
+     "pep_count": 743,
+     "region": "East"
+    },
+    {
+     "code": "ZA",
+     "flag": "🇿🇦",
+     "name": "South Africa",
+     "pep_count": 2803,
+     "region": "Southern"
+    },
+    {
+     "code": "SS",
+     "flag": "🇸🇸",
+     "name": "South Sudan",
+     "pep_count": 1202,
+     "region": "East"
+    },
+    {
+     "code": "SD",
+     "flag": "🇸🇩",
+     "name": "Sudan",
+     "pep_count": 1017,
+     "region": "North"
+    },
+    {
+     "code": "TZ",
+     "flag": "🇹🇿",
+     "name": "Tanzania",
+     "pep_count": 1414,
+     "region": "East"
+    },
+    {
+     "code": "TG",
+     "flag": "🇹🇬",
+     "name": "Togo",
+     "pep_count": 736,
+     "region": "West"
+    },
+    {
+     "code": "TN",
+     "flag": "🇹🇳",
+     "name": "Tunisia",
+     "pep_count": 1181,
+     "region": "North"
+    },
+    {
+     "code": "UG",
+     "flag": "🇺🇬",
+     "name": "Uganda",
+     "pep_count": 2039,
+     "region": "East"
+    },
+    {
+     "code": "ZM",
+     "flag": "🇿🇲",
+     "name": "Zambia",
+     "pep_count": 629,
+     "region": "Southern"
+    },
+    {
+     "code": "ZW",
+     "flag": "🇿🇼",
+     "name": "Zimbabwe",
+     "pep_count": 1077,
+     "region": "Southern"
+    }
+   ],
+   "total_countries": 54
+  },
+  "status": 200
+ },
+ "GET /api/v1/pep/wd:Q43179?": {
+  "json": {
+   "aliases": [
+    "Sirleaf Ellen Johnson",
+    "E. J. Sirleaf",
+    "Ellen Johnson Sirleaf",
+    "Sirleaf, Ellen",
+    "Ellen Sirleaf"
+   ],
+   "datasets": [
+    "africapep-wikidata"
+   ],
+   "date_of_birth": "1938-10-29",
+   "first_seen": null,
+   "flag": "🇱🇷",
+   "full_name": "Ellen Johnson Sirleaf",
+   "gender": "",
+   "id": "wd:Q43179",
+   "is_active_pep": false,
+   "last_seen": null,
+   "nationality": "LR",
+   "pep_tier": 1,
+   "positions": [
+    {
+     "branch": "EXECUTIVE",
+     "country": "LR",
+     "end_date": null,
+     "flag": "🇱🇷",
+     "institution": "Cabinet Of Liberia",
+     "is_current": true,
+     "start_date": "2018-01-22",
+     "title": "Minister of Internal Affairs"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "LR",
+     "end_date": "2018-01-22",
+     "flag": "🇱🇷",
+     "institution": "Cabinet Of Liberia",
+     "is_current": false,
+     "start_date": "2006-01-16",
+     "title": "President of Liberia"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "LR",
+     "end_date": "2012-02-10",
+     "flag": "🇱🇷",
+     "institution": "Cabinet Of Liberia",
+     "is_current": true,
+     "start_date": "2010-11-03",
+     "title": "Minister of Foreign Affairs"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "LR",
+     "end_date": "1980-04-01",
+     "flag": "🇱🇷",
+     "institution": "Cabinet Of Liberia",
+     "is_current": false,
+     "start_date": "1979-01-01",
+     "title": "Finance Minister of Liberia"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "LR",
+     "end_date": "2017-06-04",
+     "flag": "🇱🇷",
+     "institution": "Chairperson Of Ecowas",
+     "is_current": false,
+     "start_date": "2016-06-04",
+     "title": "Chairperson of ECOWAS"
+    }
+   ],
+   "risk_level": "high",
+   "sources": [
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-13T05:39:03.360128000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-12-13T05:35:40.701938000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-12-13T05:35:40.701938000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-12-13T05:35:40.701938000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-12-06T07:07:02.105395000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-12-06T07:07:02.105395000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-12-06T07:07:02.105395000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-29T05:15:36.185176000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-29T05:15:36.185176000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-29T05:15:36.185176000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-22T06:24:50.407153000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-22T06:24:50.407153000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-22T06:24:50.407153000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-15T05:29:02.121480000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-15T05:29:02.121480000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-15T05:29:02.121480000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-08T06:22:23.550323000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-08T06:22:23.550323000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-08T06:22:23.550323000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-01T04:38:31.175288000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-01T04:38:31.175288000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-11-01T04:38:31.175288000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-25T05:44:42.071943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-25T05:44:42.071943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-25T05:44:42.071943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-18T05:45:10.323172000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-18T05:45:10.323172000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-18T05:45:10.323172000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-11T06:37:18.035688000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-11T06:37:18.035688000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-11T06:37:18.035688000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-04T05:00:35.492358000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-04T05:00:35.492358000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-10-04T05:00:35.492358000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-27T04:52:26.696510000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-27T04:52:26.696510000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-27T04:52:26.696510000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-20T07:37:27.262311000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-20T07:37:27.262311000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-20T07:37:27.262311000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-13T05:39:03.360128000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-20T16:48:02.633525000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-20T16:48:02.633525000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-20T16:48:02.633525000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-20T16:48:02.633525000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-20T16:48:02.633525000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-21T03:28:50.169820000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-21T03:28:50.169820000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-21T03:28:50.169820000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-21T03:28:50.169820000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-21T03:28:50.169820000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-28T03:34:28.294129000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-06-28T03:34:28.294129000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-05T03:36:19.976276000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-05T03:36:19.976276000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-12T03:43:13.182864000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-12T03:43:13.182864000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-13T21:22:47.760035000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-13T21:22:47.760035000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-13T21:22:47.760035000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-19T04:15:34.173989000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-19T04:15:34.173989000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-19T04:15:34.173989000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-26T04:05:15.521474000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-26T04:05:15.521474000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-07-26T04:05:15.521474000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-02T06:19:27.400089000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-02T06:19:27.400089000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-02T06:19:27.400089000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-09T06:07:39.017608000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-09T06:07:39.017608000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-09T06:07:39.017608000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-16T05:07:42.454067000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-16T05:07:42.454067000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-16T05:07:42.454067000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-23T06:34:57.402323000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-23T06:34:57.402323000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-23T06:34:57.402323000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-30T05:35:01.394921000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-30T05:35:01.394921000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-08-30T05:35:01.394921000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-06T04:05:17.473530000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-06T04:05:17.473530000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-06T04:05:17.473530000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    },
+    {
+     "country": "LR",
+     "scraped_at": "2026-09-13T05:39:03.360128000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q1014"
+    }
+   ]
+  },
+  "status": 200
+ },
+ "GET /api/v1/pep/wd:Q718601?": {
+  "json": {
+   "aliases": [
+    "Akufo-Addo"
+   ],
+   "datasets": [
+    "africapep-wikidata"
+   ],
+   "date_of_birth": "1944-03-29",
+   "first_seen": null,
+   "flag": "🇬🇭",
+   "full_name": "Akufo-Addo",
+   "gender": "",
+   "id": "wd:Q718601",
+   "is_active_pep": false,
+   "last_seen": null,
+   "nationality": "GH",
+   "pep_tier": 1,
+   "positions": [
+    {
+     "branch": "EXECUTIVE",
+     "country": "GH",
+     "end_date": "2009-01-01",
+     "flag": "🇬🇭",
+     "institution": "Parliament of Ghana",
+     "is_current": false,
+     "start_date": "1997-01-01",
+     "title": "Member of the Parliament of Ghana"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "GH",
+     "end_date": null,
+     "flag": "🇬🇭",
+     "institution": "President",
+     "is_current": true,
+     "start_date": null,
+     "title": "president"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "GH",
+     "end_date": "2009-01-06",
+     "flag": "🇬🇭",
+     "institution": "Member Of The 4Th Parliament Of The 4Th Republic Of Ghana",
+     "is_current": false,
+     "start_date": "2005-01-07",
+     "title": "Member of the 4th Parliament of the 4th Republic of Ghana"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "GH",
+     "end_date": "2022-07-03",
+     "flag": "🇬🇭",
+     "institution": "Chairperson Of Ecowas",
+     "is_current": false,
+     "start_date": "2020-06-02",
+     "title": "Chairperson of ECOWAS"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "GH",
+     "end_date": "2025-01-07",
+     "flag": "🇬🇭",
+     "institution": "Cabinet Of Ghana",
+     "is_current": false,
+     "start_date": "2017-01-07",
+     "title": "President of Ghana"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "GH",
+     "end_date": "2003-04-24",
+     "flag": "🇬🇭",
+     "institution": "Cabinet Of Ghana",
+     "is_current": false,
+     "start_date": "2001-02-01",
+     "title": "Minister of Justice of Ghana"
+    },
+    {
+     "branch": "MILITARY",
+     "country": "GH",
+     "end_date": "2003-04-24",
+     "flag": "🇬🇭",
+     "institution": "Attorney General Of Ghana",
+     "is_current": false,
+     "start_date": "2001-02-01",
+     "title": "Attorney General of Ghana"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "GH",
+     "end_date": "2007-07-01",
+     "flag": "🇬🇭",
+     "institution": "Cabinet Of Ghana",
+     "is_current": false,
+     "start_date": "2003-04-01",
+     "title": "Minister for Foreign Affairs"
+    },
+    {
+     "branch": "EXECUTIVE",
+     "country": "GH",
+     "end_date": "2005-01-06",
+     "flag": "🇬🇭",
+     "institution": "Member Of The 3Rd Parliament Of The 4Th Republic Of Ghana",
+     "is_current": false,
+     "start_date": "2001-01-07",
+     "title": "Member of the 3rd Parliament of the 4th Republic of Ghana"
+    }
+   ],
+   "risk_level": "high",
+   "sources": [
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-05T03:16:49.056082000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-13T04:45:56.484910000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-13T04:45:56.484910000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-13T04:45:56.484910000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-13T04:45:56.484910000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-13T04:45:56.484910000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-13T04:45:56.484910000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-13T04:45:56.484910000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-13T04:45:56.484910000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-06T06:03:48.338867000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-06T06:03:48.338867000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-06T06:03:48.338867000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-06T06:03:48.338867000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-06T06:03:48.338867000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-06T06:03:48.338867000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-06T06:03:48.338867000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-12-06T06:03:48.338867000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-29T04:29:04.289076000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-22T05:20:44.501712000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-15T04:44:52.577073000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-15T04:44:52.577073000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-15T04:44:52.577073000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-15T04:44:52.577073000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-15T04:44:52.577073000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-15T04:44:52.577073000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-15T04:44:52.577073000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-15T04:44:52.577073000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-15T04:44:52.577073000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-08T05:25:51.744803000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-08T05:25:51.744803000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-08T05:25:51.744803000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-08T05:25:51.744803000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-08T05:25:51.744803000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-08T05:25:51.744803000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-08T05:25:51.744803000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-08T05:25:51.744803000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-08T05:25:51.744803000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-01T04:02:25.909674000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-01T04:02:25.909674000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-01T04:02:25.909674000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-01T04:02:25.909674000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-01T04:02:25.909674000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-01T04:02:25.909674000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-01T04:02:25.909674000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-01T04:02:25.909674000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-11-01T04:02:25.909674000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-25T04:51:48.618146000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-25T04:51:48.618146000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-25T04:51:48.618146000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-25T04:51:48.618146000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-25T04:51:48.618146000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-25T04:51:48.618146000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-25T04:51:48.618146000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-25T04:51:48.618146000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-25T04:51:48.618146000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-18T04:42:06.676060000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-18T04:42:06.676060000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-18T04:42:06.676060000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-18T04:42:06.676060000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-18T04:42:06.676060000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-18T04:42:06.676060000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-18T04:42:06.676060000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-18T04:42:06.676060000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-18T04:42:06.676060000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-11T05:28:55.705483000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-11T05:28:55.705483000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-11T05:28:55.705483000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-11T05:28:55.705483000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-11T05:28:55.705483000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-11T05:28:55.705483000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-11T05:28:55.705483000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-11T05:28:55.705483000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-11T05:28:55.705483000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-04T04:30:54.339830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-04T04:30:54.339830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-04T04:30:54.339830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-04T04:30:54.339830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-04T04:30:54.339830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-04T04:30:54.339830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-04T04:30:54.339830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-04T04:30:54.339830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-10-04T04:30:54.339830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-27T04:24:02.191182000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-27T04:24:02.191182000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-27T04:24:02.191182000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-27T04:24:02.191182000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-27T04:24:02.191182000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-27T04:24:02.191182000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-27T04:24:02.191182000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-27T04:24:02.191182000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-27T04:24:02.191182000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-20T06:58:36.530670000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-20T06:58:36.530670000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-20T06:58:36.530670000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-20T06:58:36.530670000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-20T06:58:36.530670000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-20T06:58:36.530670000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-20T06:58:36.530670000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-20T06:58:36.530670000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-13T04:59:08.264828000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-13T04:59:08.264828000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-13T04:59:08.264828000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-13T04:59:08.264828000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-13T04:59:08.264828000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-13T04:59:08.264828000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-13T04:59:08.264828000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-13T04:59:08.264828000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-06T03:38:44.660442000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-06T03:38:44.660442000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-06T03:38:44.660442000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-06T03:38:44.660442000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-06T03:38:44.660442000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-06T03:38:44.660442000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-06T03:38:44.660442000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-06T03:38:44.660442000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-09-06T03:38:44.660442000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-30T04:44:19.415814000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-30T04:44:19.415814000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-30T04:44:19.415814000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-30T04:44:19.415814000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-30T04:44:19.415814000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-30T04:44:19.415814000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-30T04:44:19.415814000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-30T04:44:19.415814000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-30T04:44:19.415814000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-23T05:43:16.511561000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-23T05:43:16.511561000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-23T05:43:16.511561000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-23T05:43:16.511561000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-23T05:43:16.511561000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-23T05:43:16.511561000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-23T05:43:16.511561000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-23T05:43:16.511561000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-16T04:38:37.686943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-16T04:38:37.686943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-16T04:38:37.686943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-16T04:38:37.686943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-16T04:38:37.686943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-16T04:38:37.686943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-16T04:38:37.686943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-16T04:38:37.686943000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-09T05:07:09.790373000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-09T05:07:09.790373000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-09T05:07:09.790373000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-09T05:07:09.790373000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-09T05:07:09.790373000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-09T05:07:09.790373000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-09T05:07:09.790373000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-09T05:07:09.790373000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-09T05:07:09.790373000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-02T05:19:42.402447000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-02T05:19:42.402447000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-02T05:19:42.402447000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-02T05:19:42.402447000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-02T05:19:42.402447000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-02T05:19:42.402447000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-02T05:19:42.402447000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-02T05:19:42.402447000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-08-02T05:19:42.402447000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-26T03:37:37.801797000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-26T03:37:37.801797000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-26T03:37:37.801797000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-26T03:37:37.801797000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-26T03:37:37.801797000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-26T03:37:37.801797000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-26T03:37:37.801797000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-26T03:37:37.801797000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-26T03:37:37.801797000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-19T03:44:40.167007000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-19T03:44:40.167007000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-19T03:44:40.167007000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-19T03:44:40.167007000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-19T03:44:40.167007000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-19T03:44:40.167007000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-19T03:44:40.167007000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-19T03:44:40.167007000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-19T03:44:40.167007000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-13T20:47:56.542830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-13T20:47:56.542830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-13T20:47:56.542830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-13T20:47:56.542830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-13T20:47:56.542830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-13T20:47:56.542830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-13T20:47:56.542830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-13T20:47:56.542830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-13T20:47:56.542830000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-12T03:22:41.958369000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-12T03:22:41.958369000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-12T03:22:41.958369000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-12T03:22:41.958369000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-12T03:22:41.958369000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-12T03:22:41.958369000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-12T03:22:41.958369000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-12T03:22:41.958369000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-05T03:16:49.056082000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-05T03:16:49.056082000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-05T03:16:49.056082000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-05T03:16:49.056082000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-05T03:16:49.056082000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-05T03:16:49.056082000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-20T16:34:49.910241000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-20T16:34:49.910241000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-20T16:34:49.910241000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-20T16:34:49.910241000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-20T16:34:49.910241000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-20T16:34:49.910241000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-20T16:34:49.910241000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-20T16:34:49.910241000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-21T03:09:47.825354000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-21T03:09:47.825354000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-21T03:09:47.825354000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-21T03:09:47.825354000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-21T03:09:47.825354000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-21T03:09:47.825354000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-21T03:09:47.825354000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-21T03:09:47.825354000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-28T03:18:03.033213000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-28T03:18:03.033213000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-28T03:18:03.033213000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-28T03:18:03.033213000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-28T03:18:03.033213000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-28T03:18:03.033213000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-28T03:18:03.033213000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-06-28T03:18:03.033213000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    },
+    {
+     "country": "GH",
+     "scraped_at": "2026-07-05T03:16:49.056082000+00:00",
+     "source_type": "WIKIDATA",
+     "source_url": "https://www.wikidata.org/wiki/Q117"
+    }
+   ]
+  },
+  "status": 200
+ },
+ "GET /api/v1/search?country=GH&limit=10&q=Mahama": {
+  "json": {
+   "limit": 10,
+   "page": 1,
+   "query": "Mahama",
+   "results": [
+    {
+     "flag": "🇬🇭",
+     "full_name": "Adam Mahama",
+     "id": "wd:Q99930398",
+     "is_active": true,
+     "nationality": "GH",
+     "pep_tier": 1,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "Ambassador Of Ghana To United States Of America",
+       "is_current": true,
+       "start_date": null,
+       "title": "ambassador of Ghana to United States of America"
+      }
+     ],
+     "risk_level": "high"
+    },
+    {
+     "flag": "🇬🇭",
+     "full_name": "Alima Mahama",
+     "id": "wd:Q1569692",
+     "is_active": true,
+     "nationality": "GH",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high"
+    },
+    {
+     "flag": "🇬🇭",
+     "full_name": "Aliu Mahama",
+     "id": "wd:Q1374550",
+     "is_active": false,
+     "nationality": "GH",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high"
+    },
+    {
+     "flag": "🇬🇭",
+     "full_name": "John Mahama",
+     "id": "wd:Q50678",
+     "is_active": false,
+     "nationality": "GH",
+     "pep_tier": 1,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "President",
+       "is_current": true,
+       "start_date": null,
+       "title": "president"
+      },
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "Pan-African Parliament",
+       "is_current": true,
+       "start_date": null,
+       "title": "Member of the Pan-African Parliament"
+      }
+     ],
+     "risk_level": "high"
+    },
+    {
+     "flag": "🇬🇭",
+     "full_name": "Mahama Ayariga",
+     "id": "wd:Q6732981",
+     "is_active": true,
+     "nationality": "GH",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high"
+    },
+    {
+     "flag": "🇬🇭",
+     "full_name": "Mahama Iddrisu",
+     "id": "wd:Q17411276",
+     "is_active": false,
+     "nationality": "GH",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high"
+    },
+    {
+     "flag": "🇬🇭",
+     "full_name": "Abdul Razak Musah",
+     "id": "wd:Q140037000",
+     "is_active": true,
+     "nationality": "GH",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "JUDICIAL",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "High Court Judge Of Ghana",
+       "is_current": true,
+       "start_date": null,
+       "title": "High Court judge of Ghana"
+      },
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated"
+    },
+    {
+     "flag": "🇬🇭",
+     "full_name": "Abibata Shani Mahama Zakariah",
+     "id": "wd:Q109650507",
+     "is_active": true,
+     "nationality": "GH",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated"
+    },
+    {
+     "flag": "🇬🇭",
+     "full_name": "Adams Ebenezer Mahama",
+     "id": "wd:Q98821200",
+     "is_active": false,
+     "nationality": "GH",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated"
+    },
+    {
+     "flag": "🇬🇭",
+     "full_name": "Alidu Mahama Seidu",
+     "id": "wd:Q136146601",
+     "is_active": true,
+     "nationality": "GH",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "Member Of The 9Th Parliament Of The 4Th Republic Of Ghana",
+       "is_current": true,
+       "start_date": null,
+       "title": "Member of the 9th Parliament of the 4th Republic of Ghana"
+      },
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated"
+    }
+   ],
+   "total": 31
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"CI\", \"name\": \"Alassane Ouattara\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "A. Ouattara",
+      "Ouattara, Alassane",
+      "Alassane Ouattara"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1942-01-01",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:34.233121+00:00",
+     "flag": "🇨🇮",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:05:51.270808+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Alassane Ouattara",
+     "nationality": "CI",
+     "pep_id": "wd:Q57413",
+     "pep_tier": 1,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "CI",
+       "end_date": null,
+       "flag": "🇨🇮",
+       "institution": "Cabinet Of Ivory Coast",
+       "is_current": true,
+       "start_date": null,
+       "title": "President of the Ivory Coast"
+      }
+     ],
+     "risk_level": "high",
+     "sources": []
+    }
+   ],
+   "query": "Alassane Ouattara",
+   "screened_at": "2026-12-16T10:41:05.255696+00:00",
+   "screening_id": "b5ee88d9-6316-4af1-b38c-5b2919851294",
+   "threshold": 0.75,
+   "total_matches": 1
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"GH\", \"date_of_birth\": \"1909\", \"name\": \"Kwame Nkrumah\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Nkrumah, Kwame",
+      "Kwame Nkrumah",
+      "K. Nkrumah"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1909-09-21",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:37.077932+00:00",
+     "flag": "🇬🇭",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:05:55.533878+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Kwame Nkrumah",
+     "nationality": "GH",
+     "pep_id": "wd:Q8620",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high",
+     "sources": []
+    }
+   ],
+   "query": "Kwame Nkrumah",
+   "screened_at": "2026-12-16T10:41:01.304648+00:00",
+   "screening_id": "494e4adb-78ab-4349-8c21-e939199dee5f",
+   "threshold": 0.75,
+   "total_matches": 1
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"GH\", \"date_of_birth\": \"1980-01-01\", \"name\": \"Akufo-Addo\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Akufo-Addo"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1944-03-29",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:37.208254+00:00",
+     "flag": "🇬🇭",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:05:55.705059+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Akufo-Addo",
+     "nationality": "GH",
+     "pep_id": "wd:Q718601",
+     "pep_tier": 1,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "President",
+       "is_current": true,
+       "start_date": null,
+       "title": "president"
+      }
+     ],
+     "risk_level": "high",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "E. Akufo-Addo",
+      "Akufo-Addo, Edward",
+      "Edward Akufo-Addo"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1906-06-26",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Akufo-Addo, Edward",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.7407
+     },
+     "first_seen": "2026-06-20T17:53:36.556507+00:00",
+     "flag": "🇬🇭",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:05:54.746354+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Edward Akufo-Addo",
+     "nationality": "GH",
+     "pep_id": "wd:Q50989",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "R. Akufo-Addo",
+      "Akufo-Addo, Rebecca",
+      "Rebecca Akufo-Addo"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1951-03-12",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Akufo-Addo, Rebecca",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.7519
+     },
+     "first_seen": "2026-06-20T17:53:37.318843+00:00",
+     "flag": "🇬🇭",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:05:55.846886+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Rebecca Akufo-Addo",
+     "nationality": "GH",
+     "pep_id": "wd:Q7301648",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "First Lady Of Ghana",
+       "is_current": true,
+       "start_date": null,
+       "title": "First Lady of Ghana"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "G. Akufo-Addo",
+      "Gyankroma Akufo-Addo",
+      "Akufo-Addo, Gyankroma"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Akufo-Addo, Gyankroma",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.6667
+     },
+     "first_seen": "2026-07-14T00:48:55.182614+00:00",
+     "flag": "🇬🇭",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:40.733294+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Gyankroma Akufo-Addo",
+     "nationality": "GH",
+     "pep_id": "wd:Q104992944",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    }
+   ],
+   "query": "Akufo-Addo",
+   "screened_at": "2026-12-16T10:41:12.655749+00:00",
+   "screening_id": "96b249fd-5d60-4131-a0b1-9b7d4ca9aec0",
+   "threshold": 0.75,
+   "total_matches": 4
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"GH\", \"name\": \"John Dramani Mahama\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "John Mahama",
+      "J. Mahama",
+      "Mahama, John"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1958-11-29",
+     "explanation": {
+      "best_variant_score": 0.8612,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.8612
+     },
+     "first_seen": "2026-06-20T17:53:36.906366+00:00",
+     "flag": "🇬🇭",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:05:55.309941+00:00",
+     "match": true,
+     "match_score": 0.8612,
+     "matched_name": "John Mahama",
+     "nationality": "GH",
+     "pep_id": "wd:Q50678",
+     "pep_tier": 1,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "President",
+       "is_current": true,
+       "start_date": null,
+       "title": "president"
+      },
+      {
+       "branch": "EXECUTIVE",
+       "country": "GH",
+       "end_date": null,
+       "flag": "🇬🇭",
+       "institution": "Pan-African Parliament",
+       "is_current": true,
+       "start_date": null,
+       "title": "Member of the Pan-African Parliament"
+      }
+     ],
+     "risk_level": "high",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Mahama Dramani",
+      "Dramani Mahama Edmond",
+      "M. E. Dramani",
+      "Mahama Edmond Dramani",
+      "Dramani, Mahama"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 0.85,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.85
+     },
+     "first_seen": "2026-06-28T05:10:46.394759+00:00",
+     "flag": "🇬🇭",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:26.331434+00:00",
+     "match": true,
+     "match_score": 0.85,
+     "matched_name": "Mahama Edmond Dramani",
+     "nationality": "GH",
+     "pep_id": "wd:Q107622687",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated",
+     "sources": []
+    }
+   ],
+   "query": "John Dramani Mahama",
+   "screened_at": "2026-12-16T10:40:57.253399+00:00",
+   "screening_id": "b5714dd1-161a-4d1c-8f15-ca021a5413e8",
+   "threshold": 0.75,
+   "total_matches": 2
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"GH\", \"name\": \"Zebulon Quarshie-Okonkwo\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [],
+   "query": "Zebulon Quarshie-Okonkwo",
+   "screened_at": "2026-12-16T10:41:06.605672+00:00",
+   "screening_id": "0052c407-1457-42dc-901e-1e1dd28b551f",
+   "threshold": 0.75,
+   "total_matches": 0
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"KE\", \"name\": \"Uhuru Kenyatta\", \"threshold\": 0.9}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Uhuru Kenyatta",
+      "Kenyatta, Uhuru",
+      "U. Kenyatta"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1961-10-26",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:38.413259+00:00",
+     "flag": "🇰🇪",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:05:57.225933+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Uhuru Kenyatta",
+     "nationality": "KE",
+     "pep_id": "wd:Q196070",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high",
+     "sources": []
+    }
+   ],
+   "query": "Uhuru Kenyatta",
+   "screened_at": "2026-12-16T10:41:13.977066+00:00",
+   "screening_id": "cff708df-92f9-4a85-ae92-e8b064572c78",
+   "threshold": 0.9,
+   "total_matches": 1
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"LR\", \"name\": \"Ellen Johnson Sirleaf\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Sirleaf Ellen Johnson",
+      "E. J. Sirleaf",
+      "Ellen Johnson Sirleaf",
+      "Sirleaf, Ellen",
+      "Ellen Sirleaf"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1938-10-29",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:38.552637+00:00",
+     "flag": "🇱🇷",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:05:57.405158+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Ellen Johnson Sirleaf",
+     "nationality": "LR",
+     "pep_id": "wd:Q43179",
+     "pep_tier": 1,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "LR",
+       "end_date": null,
+       "flag": "🇱🇷",
+       "institution": "Cabinet Of Liberia",
+       "is_current": true,
+       "start_date": null,
+       "title": "Minister of Internal Affairs"
+      },
+      {
+       "branch": "EXECUTIVE",
+       "country": "LR",
+       "end_date": null,
+       "flag": "🇱🇷",
+       "institution": "Cabinet Of Liberia",
+       "is_current": true,
+       "start_date": null,
+       "title": "Minister of Foreign Affairs"
+      }
+     ],
+     "risk_level": "high",
+     "sources": []
+    }
+   ],
+   "query": "Ellen Johnson Sirleaf",
+   "screened_at": "2026-12-16T10:41:15.260417+00:00",
+   "screening_id": "50f24118-c140-4d3f-a916-2768f7bba6e9",
+   "threshold": 0.75,
+   "total_matches": 1
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"LY\", \"name\": \"Muammar Qaddafi\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Gaddafi, Muammar",
+      "Muammar Gaddafi",
+      "M. Gaddafi"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1942-06-07",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:38.870292+00:00",
+     "flag": "🇱🇾",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:05:57.811343+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Muammar Gaddafi",
+     "nationality": "LY",
+     "pep_id": "wd:Q19878",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high",
+     "sources": []
+    }
+   ],
+   "query": "Muammar Qaddafi",
+   "screened_at": "2026-12-16T10:41:02.613666+00:00",
+   "screening_id": "1d63f7d1-ef02-433f-b919-2ab775f56f8d",
+   "threshold": 0.75,
+   "total_matches": 1
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"NG\", \"name\": \"Ibrahim Abdullahi\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Ibrahim, Abdullahi",
+      "Abdullahi Ibraheem",
+      "Abdullahi Ibrahima",
+      "Abdullahi Ibrahim",
+      "A. Ibrahim"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1939-01-14",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:41.064463+00:00",
+     "flag": "🇳🇬",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:01.679769+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Abdullahi Ibrahim",
+     "nationality": "NG",
+     "pep_id": "wd:Q1088901",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Abdullahi Ibrahim Gbadebo",
+      "Ibrahima Gbadebo Abdullahi",
+      "Ibrahim Gbadebo Abdullahi",
+      "Ibrahim Abdullahi",
+      "I. G. Abdullahi",
+      "Ibraheem Gbadebo Abdullahi",
+      "Abdullahi, Ibrahim",
+      "I. M. Alfa",
+      "Ibraheem Mahmud Alfa",
+      "Ibrahim Alfa",
+      "Alfa, Ibrahim",
+      "Ibrahim Mahmud Alfa",
+      "Alfa Ibrahim Mahmud",
+      "Ibrahima Mahmud Alfa"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1946-08-14",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Ibrahim Alfa",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9125
+     },
+     "first_seen": "2026-06-28T05:10:50.840021+00:00",
+     "flag": "🇳🇬",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:30.179389+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Ibrahim Gbadebo Abdullahi",
+     "nationality": "NG",
+     "pep_id": "wd:Q135917821",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "LEGISLATIVE",
+       "country": "NG",
+       "end_date": null,
+       "flag": "🇳🇬",
+       "institution": "House Of Representatives Of Nigeria",
+       "is_current": true,
+       "start_date": null,
+       "title": "member of the House of Representatives of Nigeria"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Abdulazeez Ibrahima",
+      "Abdulazeez Ibrahim",
+      "Abdulazeez Ibraheem",
+      "Ibrahim, Abdulazeez",
+      "A. Ibrahim"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1957-11-27",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:41.043553+00:00",
+     "flag": "🇳🇬",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:01.652825+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Abdulazeez Ibrahim",
+     "nationality": "NG",
+     "pep_id": "wd:Q4665788",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Ibrahimabdullahi"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 0.9882,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9882
+     },
+     "first_seen": "2026-06-20T17:53:41.764266+00:00",
+     "flag": "🇳🇬",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:03.133270+00:00",
+     "match": true,
+     "match_score": 0.9882,
+     "matched_name": "Ibrahimabdullahi",
+     "nationality": "NG",
+     "pep_id": "wd:Q4666132",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Dutse, Ibrahim",
+      "Ibrahim Abdullahi Dutse",
+      "Dutse Ibrahim Abdullahi",
+      "I. A. Dutse",
+      "Ibrahim Dutse",
+      "Ibrahima Abdullahi Dutse",
+      "Ibraheem Abdullahi Dutse"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1959-11-24",
+     "explanation": {
+      "best_variant_score": 0.9478,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9478
+     },
+     "first_seen": "2026-06-20T17:53:41.734915+00:00",
+     "flag": "🇳🇬",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:03.077201+00:00",
+     "match": true,
+     "match_score": 0.9478,
+     "matched_name": "Ibrahim Abdullahi Dutse",
+     "nationality": "NG",
+     "pep_id": "wd:Q35538057",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Ibrahim Danbaba",
+      "Danbaba Ibrahim Abdullahi",
+      "Ibrahim Abdullahi Danbaba",
+      "I. A. Danbaba",
+      "Ibraheem Abdullahi Danbaba",
+      "Danbaba, Ibrahim",
+      "Ibrahima Abdullahi Danbaba"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1953-01-01",
+     "explanation": {
+      "best_variant_score": 0.936,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.936
+     },
+     "first_seen": "2026-06-20T17:53:41.734158+00:00",
+     "flag": "🇳🇬",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:03.075879+00:00",
+     "match": true,
+     "match_score": 0.936,
+     "matched_name": "Ibrahim Abdullahi Danbaba",
+     "nationality": "NG",
+     "pep_id": "wd:Q84712546",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "NG",
+       "end_date": null,
+       "flag": "🇳🇬",
+       "institution": "Senate of Nigeria",
+       "is_current": true,
+       "start_date": null,
+       "title": "member of the Senate of Nigeria"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Ali Abdullahi Ibrahim",
+      "Ali Ibrahim",
+      "Ibrahim Ali Abdullahi",
+      "A. A. Ibrahim",
+      "Ali Abdullahi Ibrahima",
+      "Ibrahim, Ali",
+      "Ali Abdullahi Ibraheem"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1964-01-01",
+     "explanation": {
+      "best_variant_score": 0.9148,
+      "matched_variant": "Ibrahim, Ali",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.8947
+     },
+     "first_seen": "2026-06-20T17:53:41.231386+00:00",
+     "flag": "🇳🇬",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:01.947926+00:00",
+     "match": true,
+     "match_score": 0.9148,
+     "matched_name": "Ali Abdullahi Ibrahim",
+     "nationality": "NG",
+     "pep_id": "wd:Q107596091",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "LEGISLATIVE",
+       "country": "NG",
+       "end_date": null,
+       "flag": "🇳🇬",
+       "institution": "House Of Representatives Of Nigeria",
+       "is_current": true,
+       "start_date": null,
+       "title": "member of the House of Representatives of Nigeria"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Abu Ibrahim",
+      "Abu Ibrahima",
+      "Abu Ibraheem",
+      "Ibrahim, Abu",
+      "A. Ibrahim"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 0.9127,
+      "matched_variant": "Ibrahim, Abu",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.7857
+     },
+     "first_seen": "2026-06-28T05:10:50.520718+00:00",
+     "flag": "🇳🇬",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:29.766812+00:00",
+     "match": true,
+     "match_score": 0.9127,
+     "matched_name": "Abu Ibrahim",
+     "nationality": "NG",
+     "pep_id": "wd:Q4670223",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Gobir, Abdullahi",
+      "Gobir Abdullahi Ibrahim",
+      "Abdullahi Gobir",
+      "Abdullahi Ibraheem Gobir",
+      "Abdullahi Ibrahima Gobir",
+      "Abdullahi Ibrahim Gobir",
+      "A. I. Gobir"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1953-01-01",
+     "explanation": {
+      "best_variant_score": 0.85,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.85
+     },
+     "first_seen": "2026-06-20T17:53:41.065405+00:00",
+     "flag": "🇳🇬",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:01.680922+00:00",
+     "match": true,
+     "match_score": 0.85,
+     "matched_name": "Abdullahi Ibrahim Gobir",
+     "nationality": "NG",
+     "pep_id": "wd:Q4666129",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "NG",
+       "end_date": null,
+       "flag": "🇳🇬",
+       "institution": "Senate of Nigeria",
+       "is_current": true,
+       "start_date": null,
+       "title": "member of the Senate of Nigeria"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Yarima Ibrahim Abdullahi",
+      "Yarima Abdullahi",
+      "Yarima Ibraheem Abdullahi",
+      "Yarima Ibrahima Abdullahi",
+      "Abdullahi Yarima Ibrahim",
+      "Y. I. Abdullahi",
+      "Abdullahi, Yarima"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1939-01-01",
+     "explanation": {
+      "best_variant_score": 0.8293,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.8293
+     },
+     "first_seen": "2026-07-14T00:48:30.035086+00:00",
+     "flag": "🇳🇬",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:12.897582+00:00",
+     "match": true,
+     "match_score": 0.8293,
+     "matched_name": "Yarima Ibrahim Abdullahi",
+     "nationality": "NG",
+     "pep_id": "wd:Q120551175",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "NG",
+       "end_date": null,
+       "flag": "🇳🇬",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Ahmed Abdullahi",
+      "Abdullahi, Ahmed",
+      "A. Abdullahi"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1945-08-22",
+     "explanation": {
+      "best_variant_score": 0.8258,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.8258
+     },
+     "first_seen": "2026-06-20T17:53:41.175421+00:00",
+     "flag": "🇳🇬",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:01.872863+00:00",
+     "match": true,
+     "match_score": 0.8258,
+     "matched_name": "Ahmed Abdullahi",
+     "nationality": "NG",
+     "pep_id": "wd:Q4695710",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "A. Umar",
+      "Abdullahi Umar",
+      "Umar, Abdullahi"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1975-01-01",
+     "explanation": {
+      "best_variant_score": 0.8002,
+      "matched_variant": "Umar, Abdullahi",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.7097
+     },
+     "first_seen": "2026-07-14T00:48:29.949323+00:00",
+     "flag": "🇳🇬",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:12.799911+00:00",
+     "match": true,
+     "match_score": 0.8002,
+     "matched_name": "Abdullahi Umar",
+     "nationality": "NG",
+     "pep_id": "wd:Q131426131",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "NG",
+       "end_date": null,
+       "flag": "🇳🇬",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "A. Adamu",
+      "Adamu, Abdullahi",
+      "Abdullahi Adamu"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1946-07-23",
+     "explanation": {
+      "best_variant_score": 0.75,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.75
+     },
+     "first_seen": "2026-06-20T17:53:41.057551+00:00",
+     "flag": "🇳🇬",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:01.672626+00:00",
+     "match": true,
+     "match_score": 0.75,
+     "matched_name": "Abdullahi Adamu",
+     "nationality": "NG",
+     "pep_id": "wd:Q4666120",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "NG",
+       "end_date": null,
+       "flag": "🇳🇬",
+       "institution": "Senate of Nigeria",
+       "is_current": true,
+       "start_date": null,
+       "title": "member of the Senate of Nigeria"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    }
+   ],
+   "query": "Ibrahim Abdullahi",
+   "screened_at": "2026-12-16T10:41:11.345761+00:00",
+   "screening_id": "59f7c556-450f-4b09-89be-9aee4a622b29",
+   "threshold": 0.75,
+   "total_matches": 13
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"NG\", \"name\": \"Olusegun Obasanjoh\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Olusegun Obasanjo",
+      "Obasanjo, Olusegun",
+      "O. Obasanjo"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1937-03-05",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:42.223806+00:00",
+     "flag": "🇳🇬",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:04.115281+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Olusegun Obasanjo",
+     "nationality": "NG",
+     "pep_id": "wd:Q202006",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Olusegun Obasanjo Prize",
+      "O. O. Prize",
+      "Prize, Olusegun",
+      "Olusegun Prize",
+      "Prize Olusegun Obasanjo"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1948-01-27",
+     "explanation": {
+      "best_variant_score": 0.9367,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9367
+     },
+     "first_seen": "2026-06-20T17:53:42.224675+00:00",
+     "flag": "🇳🇬",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:04.116604+00:00",
+     "match": true,
+     "match_score": 0.9367,
+     "matched_name": "Olusegun Obasanjo Prize",
+     "nationality": "NG",
+     "pep_id": "wd:Q61789146",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "NG",
+       "end_date": null,
+       "flag": "🇳🇬",
+       "institution": "Deputy Governor Of Kaduna State",
+       "is_current": true,
+       "start_date": null,
+       "title": "Deputy Governor of Kaduna State"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Olusegun Osoba",
+      "O. Osoba",
+      "Osoba, Olusegun"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1939-07-15",
+     "explanation": {
+      "best_variant_score": 0.927,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.927
+     },
+     "first_seen": "2026-06-20T17:53:42.226614+00:00",
+     "flag": "🇳🇬",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:04.119501+00:00",
+     "match": true,
+     "match_score": 0.927,
+     "matched_name": "Olusegun Osoba",
+     "nationality": "NG",
+     "pep_id": "wd:Q7088864",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated",
+     "sources": []
+    }
+   ],
+   "query": "Olusegun Obasanjoh",
+   "screened_at": "2026-12-16T10:41:03.921577+00:00",
+   "screening_id": "f81cfaae-6a53-489a-9110-ac7f1df528a1",
+   "threshold": 0.75,
+   "total_matches": 3
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"RW\", \"name\": \"Paul Kagame\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Kagame, Paul",
+      "Paul Kagame",
+      "P. Kagame"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1957-10-23",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:42.694180+00:00",
+     "flag": "🇷🇼",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:04.951133+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Paul Kagame",
+     "nationality": "RW",
+     "pep_id": "wd:Q1231345",
+     "pep_tier": 1,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "RW",
+       "end_date": null,
+       "flag": "🇷🇼",
+       "institution": "President Of Rwanda",
+       "is_current": true,
+       "start_date": null,
+       "title": "President of Rwanda"
+      }
+     ],
+     "risk_level": "high",
+     "sources": []
+    }
+   ],
+   "query": "Paul Kagame",
+   "screened_at": "2026-12-16T10:40:58.613976+00:00",
+   "screening_id": "5fe9d62b-dcfd-4304-b1d7-f1145c1782ff",
+   "threshold": 0.75,
+   "total_matches": 1
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"country\": \"ZA\", \"name\": \"Cyril Ramaphosa\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Ramaphosa, Cyril",
+      "C. Ramaphosa",
+      "Cyril Ramaphosa"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1952-11-17",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 1.0
+     },
+     "first_seen": "2026-06-20T17:53:43.581273+00:00",
+     "flag": "🇿🇦",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:06.213996+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Cyril Ramaphosa",
+     "nationality": "ZA",
+     "pep_id": "wd:Q1148669",
+     "pep_tier": 1,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "ZA",
+       "end_date": null,
+       "flag": "🇿🇦",
+       "institution": "Cabinet Of South Africa",
+       "is_current": true,
+       "start_date": null,
+       "title": "President of South Africa"
+      }
+     ],
+     "risk_level": "high",
+     "sources": []
+    }
+   ],
+   "query": "Cyril Ramaphosa",
+   "screened_at": "2026-12-16T10:40:59.898398+00:00",
+   "screening_id": "c238c6a8-46b1-4535-953f-d1923aa0a101",
+   "threshold": 0.75,
+   "total_matches": 1
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"name\": \"Mohamed Ali\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [
+    {
+     "aliases": [
+      "Muhammad Mohamed Ali",
+      "M. M. Ali",
+      "Mohamed Muhammad Ali",
+      "Ali Mohamed Mohamed",
+      "Mohamed Mohamad Ali",
+      "Ali, Mohamed",
+      "Mohamed Mohammed Ali",
+      "Mohamed Ali",
+      "Mohamed Mohamed Ali",
+      "Mohammed Mohamed Ali",
+      "Mohamad Mohamed Ali"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Mohamed Ali",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9158
+     },
+     "first_seen": "2026-07-14T00:48:57.072617+00:00",
+     "flag": "🇰🇪",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:42.265511+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Mohamed Mohamed Ali",
+     "nationality": "KE",
+     "pep_id": "wd:Q115693858",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "KE",
+       "end_date": null,
+       "flag": "🇰🇪",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Ali Alio Mohamed",
+      "A. A. Mohamed",
+      "Ali Alio Mohammed",
+      "Ali Alio Mohamad",
+      "Mohamed, Ali",
+      "Ali Alio Muhammad",
+      "Ali Mohamed",
+      "Mohamed Ali Alio"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Mohamed Ali Alio",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.8148
+     },
+     "first_seen": "2026-06-28T05:10:51.767785+00:00",
+     "flag": "🇸🇴",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:31.201502+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Ali Alio Mohamed",
+     "nationality": "SO",
+     "pep_id": "wd:Q135018787",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "SO",
+       "end_date": null,
+       "flag": "🇸🇴",
+       "institution": "Minister",
+       "is_current": true,
+       "start_date": null,
+       "title": "minister"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Mohamed Ahmed Ali",
+      "Ali Mohamed Ahmed",
+      "Mohamad Ahmed Ali",
+      "Ali, Mohamed",
+      "Mohamed Ali",
+      "Mohammed Ahmed Ali",
+      "M. A. Ali",
+      "Muhammad Ahmed Ali",
+      "Mohammed Ahmed Alhag",
+      "Alhag, Mohammed",
+      "Muhammad Ahmed Alhag",
+      "Mohamed Ahmed Alhag",
+      "Mohammed Alhag",
+      "M. A. Alhag",
+      "Alhag Mohammed Ahmed",
+      "Mohamad Ahmed Alhag",
+      "M. A. M. Al-Dabi",
+      "Mohamed Ahmed Mustafa Al-Dabi",
+      "Al-Dabi, Mohammed",
+      "Muhammad Ahmed Mustafa Al-Dabi",
+      "Mohammed Al-Dabi",
+      "Mohamad Ahmed Mustafa Al-Dabi",
+      "Al-Dabi Mohammed Ahmed Mustafa",
+      "Mohammed Ahmed Mustafa Al-Dabi"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1948-02-01",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Mohammed Al-Dabi",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9294
+     },
+     "first_seen": "2026-07-14T00:48:31.244340+00:00",
+     "flag": "🇸🇩",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:14.346085+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Mohamed Ahmed Ali",
+     "nationality": "SD",
+     "pep_id": "wd:Q135230542",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "SD",
+       "end_date": null,
+       "flag": "🇸🇩",
+       "institution": "Diplomatic Corps",
+       "is_current": true,
+       "start_date": null,
+       "title": "ambassador"
+      },
+      {
+       "branch": "EXECUTIVE",
+       "country": "SD",
+       "end_date": null,
+       "flag": "🇸🇩",
+       "institution": "Minister",
+       "is_current": true,
+       "start_date": null,
+       "title": "minister"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Ali Mohamud Muhammad",
+      "Ali Mohamud Mohammed",
+      "Mohamed, Ali",
+      "Ali Mohamud Mohamed",
+      "Ali Mohamud Mohamad",
+      "Ali Mohamed",
+      "Mohamed Ali Mohamud",
+      "A. M. Mohamed",
+      "Mohamed, Mohammad",
+      "Mohamed Mohammad Ali",
+      "Mohammad Ali Mohamad",
+      "Mohammad Ali Mohammed",
+      "Mohammad Ali Muhammad",
+      "M. A. Mohamed",
+      "Mohammad Ali Mohamed",
+      "Mohammad Mohamed"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1979-08-04",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Mohammad Mohamed",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.7333
+     },
+     "first_seen": "2026-06-28T05:10:46.912252+00:00",
+     "flag": "🇰🇪",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:26.973925+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Ali Mohamud Mohamed",
+     "nationality": "KE",
+     "pep_id": "wd:Q4725044",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "KE",
+       "end_date": null,
+       "flag": "🇰🇪",
+       "institution": "National Assembly",
+       "is_current": true,
+       "start_date": null,
+       "title": "Member of the National Assembly"
+      },
+      {
+       "branch": "EXECUTIVE",
+       "country": "KE",
+       "end_date": null,
+       "flag": "🇰🇪",
+       "institution": "Governor Of Marsabit County",
+       "is_current": true,
+       "start_date": null,
+       "title": "Governor of Marsabit County"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Ali Ameir Mohamed",
+      "A. A. Mohamed",
+      "Mohamed Ali Ameir",
+      "Ali Ameir Muhammad",
+      "Mohamed, Ali",
+      "Ali Ameir Mohammed",
+      "Ali Ameir Mohamad",
+      "Ali Mohamed",
+      "Ali Juma Mohammed",
+      "Ali Juma Mohamad",
+      "Ali Juma Muhammad",
+      "A. J. Mohamed",
+      "Ali Juma Mohamed",
+      "Mohamed Ali Juma"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1972-05-22",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Mohamed Ali Juma",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.7857
+     },
+     "first_seen": "2026-07-14T00:48:33.284075+00:00",
+     "flag": "🇹🇿",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:16.434010+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Ali Ameir Mohamed",
+     "nationality": "TZ",
+     "pep_id": "wd:Q20605199",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "TZ",
+       "end_date": null,
+       "flag": "🇹🇿",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Mohamed Al-Mardi",
+      "Mohamad Ali Al-Mardi",
+      "Mohamed Ali Al-Mardi",
+      "Muhammad Ali Al-Mardi",
+      "Mohammed Ali Al-Mardi",
+      "M. A. Al-Mardi",
+      "Al-Mardi, Mohamed",
+      "Al-Mardi Mohamed Ali",
+      "Al-Mirghani, Mohamed",
+      "Al-Mirghani Mohamed Osman",
+      "Muhammad Osman Al-Mirghani",
+      "Mohammed Osman Al-Mirghani",
+      "M. O. Al-Mirghani",
+      "Mohamed Al-Mirghani",
+      "Mohamad Osman Al-Mirghani",
+      "Mohamed Osman Al-Mirghani"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1936-01-01",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Mohamed Al-Mirghani",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.91
+     },
+     "first_seen": "2026-07-14T00:48:31.504893+00:00",
+     "flag": "🇸🇩",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:14.512610+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Mohamed Ali Al-Mardi",
+     "nationality": "SD",
+     "pep_id": "wd:Q136309083",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "SD",
+       "end_date": null,
+       "flag": "🇸🇩",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Ali Ameir Mohamed",
+      "Mohammed Ali Ameir",
+      "A. A. Mohammed",
+      "Ali Ameir Muhammad",
+      "Ali Ameir Mohammed",
+      "Ali Ameir Mohamad",
+      "Mohammed, Ali",
+      "Ali Mohammed",
+      "Ali Salim Mohamad",
+      "Ali Salim Mohamed",
+      "Mohamed, Ali",
+      "Mohamed Ali Salim",
+      "A. S. Mohamed",
+      "Ali Mohamed",
+      "Ali Salim Muhammad",
+      "Ali Salim Mohammed"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Ali Mohamed",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.7586
+     },
+     "first_seen": "2026-06-28T05:10:53.375105+00:00",
+     "flag": "🇹🇿",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:33.033233+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Ali Ameir Mohammed",
+     "nationality": "TZ",
+     "pep_id": "wd:Q134964039",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "TZ",
+       "end_date": null,
+       "flag": "🇹🇿",
+       "institution": "Minister",
+       "is_current": true,
+       "start_date": null,
+       "title": "minister"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Ali Yassin Mohammed",
+      "Ali Yassin Muhammad",
+      "Ali Yassin Mohamed",
+      "Mohamed, Ali",
+      "Ali Yassin Mohamad",
+      "A. Y. Mohamed",
+      "Ali Mohamed",
+      "Mohamed Ali Yassin"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1965-12-24",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Mohamed Ali Yassin",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.7586
+     },
+     "first_seen": "2026-07-14T00:48:31.871553+00:00",
+     "flag": "🇸🇴",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:14.903439+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Ali Yassin Mohamed",
+     "nationality": "SO",
+     "pep_id": "wd:Q4725264",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "SO",
+       "end_date": null,
+       "flag": "🇸🇴",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Mohammed Warsame Ali",
+      "Muhammad Warsame Ali",
+      "Ali, Mohamed",
+      "M. W. Ali",
+      "Mohamed Ali",
+      "Mohamed Warsame Ali",
+      "Ali Mohamed Warsame",
+      "Mohamad Warsame Ali"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1937-01-01",
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Mohamed Ali",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9158
+     },
+     "first_seen": "2026-06-20T17:53:43.397510+00:00",
+     "flag": "🇸🇴",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:06.006014+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Mohamed Warsame Ali",
+     "nationality": "SO",
+     "pep_id": "wd:Q768117",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Mohammed Ma'Alin Ali",
+      "Mohamad Ma'Alin Ali",
+      "Mohamed Ma'Alin Ali",
+      "M. M. Ali",
+      "Mohammed Ali",
+      "Ali, Mohammed",
+      "Mohammed MaAlin Ali",
+      "Muhammad Ma'Alin Ali",
+      "Ali Mohammed Ma'Alin"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 1.0,
+      "matched_variant": "Mohammed MaAlin Ali",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.91
+     },
+     "first_seen": "2026-12-06T13:20:09.523950+00:00",
+     "flag": "🇪🇹",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:47.876677+00:00",
+     "match": true,
+     "match_score": 1.0,
+     "matched_name": "Mohammed Ma'Alin Ali",
+     "nationality": "ET",
+     "pep_id": "wd:Q142387769",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "ET",
+       "end_date": null,
+       "flag": "🇪🇹",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Alin Mohamed Ahmed",
+      "Muhammad Ahmed Alin",
+      "Mohamed Alin",
+      "Alin, Mohamed",
+      "Mohammed Ahmed Alin",
+      "Mohamed Ahmed Alin",
+      "M. A. Alin",
+      "Mohamad Ahmed Alin"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1951-10-20",
+     "explanation": {
+      "best_variant_score": 0.9833,
+      "matched_variant": "Mohamed Alin",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9222
+     },
+     "first_seen": "2026-06-20T17:53:43.356242+00:00",
+     "flag": "🇸🇴",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:05.953449+00:00",
+     "match": true,
+     "match_score": 0.9833,
+     "matched_name": "Mohamed Ahmed Alin",
+     "nationality": "SO",
+     "pep_id": "wd:Q16146341",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Mohammed Mzali",
+      "M. Mzali",
+      "Muhammad Mzali",
+      "Mohamad Mzali",
+      "Mzali, Mohamed",
+      "Mohamed Mzali"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1925-12-23",
+     "explanation": {
+      "best_variant_score": 0.9692,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9692
+     },
+     "first_seen": "2026-06-20T17:53:47.214318+00:00",
+     "flag": "🇹🇳",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:09.940687+00:00",
+     "match": true,
+     "match_score": 0.9692,
+     "matched_name": "Mohamed Mzali",
+     "nationality": "TN",
+     "pep_id": "wd:Q377921",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Muhammad Alkali",
+      "M. Alkali",
+      "Mohammed Alkali",
+      "Mohamad Alkali",
+      "Mohamed Alkali",
+      "Alkali, Mohammed"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1950-01-17",
+     "explanation": {
+      "best_variant_score": 0.9571,
+      "matched_variant": "Mohamed Alkali",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9467
+     },
+     "first_seen": "2026-06-20T17:53:42.042789+00:00",
+     "flag": "🇳🇬",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:06:03.785760+00:00",
+     "match": true,
+     "match_score": 0.9571,
+     "matched_name": "Mohammed Alkali",
+     "nationality": "NG",
+     "pep_id": "wd:Q6892960",
+     "pep_tier": 2,
+     "positions": [],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Said Mohamed Ali",
+      "Said, Mohamed",
+      "Mohamad Ali Said",
+      "Mohammed Ali Said",
+      "Muhammad Ali Said",
+      "Mohamed Said",
+      "Mohamed Ali Said",
+      "M. A. Said"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 0.9485,
+      "matched_variant": "Mohamed Said",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9375
+     },
+     "first_seen": "2026-10-11T11:17:05.953622+00:00",
+     "flag": "🇰🇲",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:45.282643+00:00",
+     "match": true,
+     "match_score": 0.9485,
+     "matched_name": "Mohamed Ali Said",
+     "nationality": "KM",
+     "pep_id": "wd:Q109399082",
+     "pep_tier": 1,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "KM",
+       "end_date": null,
+       "flag": "🇰🇲",
+       "institution": "President Of Mohéli",
+       "is_current": true,
+       "start_date": null,
+       "title": "President of Mohéli"
+      }
+     ],
+     "risk_level": "high",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Mohamad Ali El Admi",
+      "Mohamed Ali Ul Admi",
+      "Mohammed Ali El Admi",
+      "Mohamed Admi",
+      "Admi Mohamed Ali El",
+      "Mohamed Ali El Admi",
+      "Muhammad Ali El Admi",
+      "Admi, Mohamed",
+      "M. A. E. Admi",
+      "Mohamed Ali Al Admi"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1949-01-01",
+     "explanation": {
+      "best_variant_score": 0.9485,
+      "matched_variant": "Mohamed Admi",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9158
+     },
+     "first_seen": "2026-07-14T00:48:57.630746+00:00",
+     "flag": "🇲🇦",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:42.852880+00:00",
+     "match": true,
+     "match_score": 0.9485,
+     "matched_name": "Mohamed Ali El Admi",
+     "nationality": "MA",
+     "pep_id": "wd:Q16135298",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "MA",
+       "end_date": null,
+       "flag": "🇲🇦",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Mohamad Ali Nur",
+      "Nur Mohamed Ali",
+      "Mohamed Ali Nur",
+      "Nur, Mohamed",
+      "Mohamed Nur",
+      "Mohammed Ali Nur",
+      "Muhammad Ali Nur",
+      "M. A. Nur"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1962-09-12",
+     "explanation": {
+      "best_variant_score": 0.9467,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9467
+     },
+     "first_seen": "2026-07-14T00:48:31.981287+00:00",
+     "flag": "🇸🇴",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:15.017480+00:00",
+     "match": true,
+     "match_score": 0.9467,
+     "matched_name": "Mohamed Ali Nur",
+     "nationality": "SO",
+     "pep_id": "wd:Q48731379",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "SO",
+       "end_date": null,
+       "flag": "🇸🇴",
+       "institution": "Diplomatic Corps",
+       "is_current": true,
+       "start_date": null,
+       "title": "ambassador"
+      },
+      {
+       "branch": "EXECUTIVE",
+       "country": "SO",
+       "end_date": null,
+       "flag": "🇸🇴",
+       "institution": "Politician",
+       "is_current": true,
+       "start_date": null,
+       "title": "Politician"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Muhammad Ali Noor",
+      "M. A. Noor",
+      "Mohamed Noor",
+      "Mohamed Ali Noor",
+      "Mohammed Ali Noor",
+      "Noor Mohamed Ali",
+      "Noor, Mohamed",
+      "Mohamad Ali Noor",
+      "Mohamad Ali Nur",
+      "Nur Mohamed Ali",
+      "Mohamed Ali Nur",
+      "Nur, Mohamed",
+      "Mohamed Nur",
+      "Mohammed Ali Nur",
+      "Muhammad Ali Nur",
+      "M. A. Nur",
+      "Mohamud Nur",
+      "Nur, Mohamud",
+      "Mohamud Abdi Nur",
+      "Nur Mohamud Abdi"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1962-09-12",
+     "explanation": {
+      "best_variant_score": 0.9467,
+      "matched_variant": "Mohamed Ali Nur",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9375
+     },
+     "first_seen": "2026-06-28T05:10:51.814185+00:00",
+     "flag": "🇸🇴",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:31.333411+00:00",
+     "match": true,
+     "match_score": 0.9467,
+     "matched_name": "Mohamed Ali Noor",
+     "nationality": "SO",
+     "pep_id": "wd:Q135018853",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "SO",
+       "end_date": null,
+       "flag": "🇸🇴",
+       "institution": "Minister",
+       "is_current": true,
+       "start_date": null,
+       "title": "minister"
+      },
+      {
+       "branch": "EXECUTIVE",
+       "country": "SO",
+       "end_date": null,
+       "flag": "🇸🇴",
+       "institution": "Diplomatic Corps",
+       "is_current": true,
+       "start_date": null,
+       "title": "ambassador"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Mohamed Adar Ali",
+      "A. A. Mohamed",
+      "Adar Mohamed",
+      "Adar Ali Mohamad",
+      "Adar Ali Mohammed",
+      "Adar Ali Mohamed",
+      "Adar Ali Muhammad",
+      "Mohamed, Adar"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": null,
+     "explanation": {
+      "best_variant_score": 0.9375,
+      "matched_variant": "Mohamed, Adar",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.8148
+     },
+     "first_seen": "2026-06-28T05:10:51.682474+00:00",
+     "flag": "🇸🇴",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:31.108239+00:00",
+     "match": true,
+     "match_score": 0.9375,
+     "matched_name": "Adar Ali Mohamed",
+     "nationality": "SO",
+     "pep_id": "wd:Q133071274",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "SO",
+       "end_date": null,
+       "flag": "🇸🇴",
+       "institution": "House Of The People",
+       "is_current": true,
+       "start_date": null,
+       "title": "Member of the House of the People of Somalia"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Haga, Mohamed",
+      "Haga Mohamed Ali",
+      "Mohammed Ali Haga",
+      "Mohamed Ali Haga",
+      "Muhammad Ali Haga",
+      "Mohamad Ali Haga",
+      "Mohamed Haga",
+      "M. A. Haga",
+      "Mohamed Hayd",
+      "Hayd, Mohamed",
+      "Mohamed Mohamud Hayd",
+      "M. M. Hayd",
+      "Hayd Mohamed Mohamud",
+      "Muhammad Mohamud Hayd",
+      "Mohamad Mohamud Hayd",
+      "Mohammed Mohamud Hayd"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1966-01-01",
+     "explanation": {
+      "best_variant_score": 0.9375,
+      "matched_variant": null,
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.9375
+     },
+     "first_seen": "2026-06-20T17:53:43.358401+00:00",
+     "flag": "🇸🇴",
+     "is_active": true,
+     "last_seen": "2026-12-13T10:06:05.956790+00:00",
+     "match": true,
+     "match_score": 0.9375,
+     "matched_name": "Mohamed Ali Haga",
+     "nationality": "SO",
+     "pep_id": "wd:Q16732722",
+     "pep_tier": 2,
+     "positions": [
+      {
+       "branch": "EXECUTIVE",
+       "country": "SO",
+       "end_date": null,
+       "flag": "🇸🇴",
+       "institution": "House Of The People",
+       "is_current": true,
+       "start_date": null,
+       "title": "Member of the House of the People of Somalia"
+      }
+     ],
+     "risk_level": "elevated",
+     "sources": []
+    },
+    {
+     "aliases": [
+      "Saïd Ali Mohamad",
+      "Said Ali Mohamed",
+      "S. A. Mohamed",
+      "Mohamed, Saïd",
+      "Saïd Ali Mohamed",
+      "Saïd Ali Mohammed",
+      "Mohamed Saïd Ali",
+      "Saïd Ali Muhammad",
+      "Saïd Mohamed"
+     ],
+     "datasets": [
+      "africapep-wikidata"
+     ],
+     "date_of_birth": "1946-01-01",
+     "explanation": {
+      "best_variant_score": 0.9375,
+      "matched_variant": "Mohamed Saïd Ali",
+      "method": "orthographic_phonetic_best",
+      "name_similarity": 0.8148
+     },
+     "first_seen": "2026-06-20T17:53:32.769248+00:00",
+     "flag": "🇰🇲",
+     "is_active": false,
+     "last_seen": "2026-12-13T10:05:49.386758+00:00",
+     "match": true,
+     "match_score": 0.9375,
+     "matched_name": "Saïd Ali Mohamed",
+     "nationality": "KM",
+     "pep_id": "wd:Q30902911",
+     "pep_tier": 1,
+     "positions": [],
+     "risk_level": "high",
+     "sources": []
+    }
+   ],
+   "query": "Mohamed Ali",
+   "screened_at": "2026-12-16T10:41:09.573330+00:00",
+   "screening_id": "f1c63367-34dd-4996-9f2d-abee83f2de51",
+   "threshold": 0.75,
+   "total_matches": 20
+  },
+  "status": 200
+ },
+ "POST /api/v1/screen? {\"name\": \"Xavierine Mbuyamba-Thorsdottir\", \"threshold\": 0.75}": {
+  "json": {
+   "matches": [],
+   "query": "Xavierine Mbuyamba-Thorsdottir",
+   "screened_at": "2026-12-16T10:41:07.933318+00:00",
+   "screening_id": "a8f2698d-c9d0-42f7-bb04-0bc2583d9c69",
+   "threshold": 0.75,
+   "total_matches": 0
+  },
+  "status": 200
+ }
+}

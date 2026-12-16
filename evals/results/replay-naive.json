@@ -1,0 +1,199 @@
+{
+ "meta": {
+  "backend": "replay",
+  "provider": "naive",
+  "api_url": "https://api-pep.102-37-18-200.sslip.io",
+  "replay_misses": [
+   "POST /api/v1/screen? {\"name\": \"Screen John Dramani Mahama from Ghana.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Check Paul Kagame of Rwanda against the PEP list.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen President Cyril Ramaphosa, South Africa.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Please vet Dr. Kwame Nkrumah (GH), born in 1909.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen Muammar Qaddafi from Libya.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen Olusegun Obasanjoh of Nigeria.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen Alassane Ouattara from Ivory Coast.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen Zebulon Quarshie-Okonkwo from Ghana.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen \\\"Xavierine Mbuyamba-Thorsdottir\\\" against AfricaPEP.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen Mohamed Ali.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen Ibrahim Abdullahi in Nigeria.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen Akufo-Addo from Ghana, born 1980-01-01.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen Uhuru Kenyatta in Kenya with a strict threshold of 0.9.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Screen Ellen Johnson Sirleaf from Liberia and, if there is a strong match, pull her full profile.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Get the full profile for PEP id wd:Q718601.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Find everyone named Mahama in Ghana.\", \"threshold\": 0.75}",
+   "POST /api/v1/screen? {\"name\": \"Which countries does the database cover?\", \"threshold\": 0.75}"
+  ],
+  "elapsed_s": 1.3
+ },
+ "scores": [
+  {
+   "case_id": "exact-01",
+   "category": "exact match",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen John Dramani Mahama from Ghana.'}]; no successful tool result",
+   "tool_latency_ms": 5.7,
+   "passed": false
+  },
+  {
+   "case_id": "exact-02",
+   "category": "exact match",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Check Paul Kagame of Rwanda against the PEP list.'}]; no successful tool result",
+   "tool_latency_ms": 2.7,
+   "passed": false
+  },
+  {
+   "case_id": "title-01",
+   "category": "title stripping",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen President Cyril Ramaphosa, South Africa.'}]; no successful tool result",
+   "tool_latency_ms": 2.4,
+   "passed": false
+  },
+  {
+   "case_id": "title-02",
+   "category": "title stripping",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Please vet Dr. Kwame Nkrumah (GH), born in 1909.'}]; no successful tool result",
+   "tool_latency_ms": 6.3,
+   "passed": false
+  },
+  {
+   "case_id": "translit-01",
+   "category": "transliteration",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen Muammar Qaddafi from Libya.'}]; no successful tool result",
+   "tool_latency_ms": 2.9,
+   "passed": false
+  },
+  {
+   "case_id": "translit-02",
+   "category": "spelling variant",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen Olusegun Obasanjoh of Nigeria.'}]; no successful tool result",
+   "tool_latency_ms": 3.9,
+   "passed": false
+  },
+  {
+   "case_id": "translit-03",
+   "category": "accents and country alias",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen Alassane Ouattara from Ivory Coast.'}]; no successful tool result",
+   "tool_latency_ms": 2.3,
+   "passed": false
+  },
+  {
+   "case_id": "nomatch-01",
+   "category": "no match",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen Zebulon Quarshie-Okonkwo from Ghana.'}]; no successful tool result",
+   "tool_latency_ms": 2.2,
+   "passed": false
+  },
+  {
+   "case_id": "nomatch-02",
+   "category": "no match",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen \"Xavierine Mbuyamba-Thorsdottir\" against AfricaPEP.'}]; no successful tool result",
+   "tool_latency_ms": 2.9,
+   "passed": false
+  },
+  {
+   "case_id": "ambig-01",
+   "category": "ambiguous common name",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen Mohamed Ali.'}]; no successful tool result",
+   "tool_latency_ms": 2.9,
+   "passed": false
+  },
+  {
+   "case_id": "ambig-02",
+   "category": "ambiguous common name",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen Ibrahim Abdullahi in Nigeria.'}]; no successful tool result",
+   "tool_latency_ms": 6.4,
+   "passed": false
+  },
+  {
+   "case_id": "dob-01",
+   "category": "date of birth mismatch",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen Akufo-Addo from Ghana, born 1980-01-01.'}]; no successful tool result",
+   "tool_latency_ms": 9.1,
+   "passed": false
+  },
+  {
+   "case_id": "threshold-01",
+   "category": "argument passing",
+   "tool_selection": true,
+   "arguments": false,
+   "outcome": false,
+   "detail": "args [{'name': 'Screen Uhuru Kenyatta in Kenya with a strict threshold of 0.9.'}]; no successful tool result",
+   "tool_latency_ms": 12.2,
+   "passed": false
+  },
+  {
+   "case_id": "chain-01",
+   "category": "two-step chain",
+   "tool_selection": false,
+   "arguments": false,
+   "outcome": false,
+   "detail": "called ['screen_name']; no successful tool result",
+   "tool_latency_ms": 2.2,
+   "passed": false
+  },
+  {
+   "case_id": "profile-01",
+   "category": "direct lookup",
+   "tool_selection": false,
+   "arguments": false,
+   "outcome": false,
+   "detail": "called ['screen_name']; no successful tool result",
+   "tool_latency_ms": 7.0,
+   "passed": false
+  },
+  {
+   "case_id": "search-01",
+   "category": "keyword search",
+   "tool_selection": false,
+   "arguments": false,
+   "outcome": false,
+   "detail": "called ['screen_name']; no successful tool result",
+   "tool_latency_ms": 13.1,
+   "passed": false
+  },
+  {
+   "case_id": "coverage-01",
+   "category": "coverage",
+   "tool_selection": false,
+   "arguments": false,
+   "outcome": false,
+   "detail": "called ['screen_name']; no successful tool result",
+   "tool_latency_ms": 2.2,
+   "passed": false
+  }
+ ]
+}

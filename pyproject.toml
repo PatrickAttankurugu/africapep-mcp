@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "africapep-mcp"
+version = "0.1.0"
+description = "MCP server for screening names against AfricaPEP, an open dataset of politically exposed persons in Africa"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Patrick Attankurugu" }]
+keywords = ["mcp", "pep", "aml", "kyc", "screening", "africa", "agents"]
+dependencies = [
+  "mcp>=2.3,<3",
+  "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.70"]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "anthropic>=0.70"]
+
+[project.scripts]
+africapep-mcp = "africapep_mcp.server:main"
+africapep-agent = "africapep_mcp.agent.cli:main"
+
+[project.urls]
+Repository = "https://github.com/PatrickAttankurugu/africapep-mcp"
+"AfricaPEP" = "https://github.com/PatrickAttankurugu/AfricaPEP"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/africapep_mcp"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
