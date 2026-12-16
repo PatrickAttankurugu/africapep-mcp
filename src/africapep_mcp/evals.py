@@ -20,8 +20,11 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import os
 import re
+import statistics
 import time
+from datetime import datetime
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -38,6 +41,14 @@ from africapep_mcp.server import build_server
 ROOT = Path(__file__).resolve().parents[2]
 CASES = ROOT / "evals" / "cases.json"
 CASSETTE = ROOT / "evals" / "fixtures" / "api_cassette.json"
+
+# Anthropic list prices in USD per million tokens (input, output), checked 16 December 2026.
+# Used only to estimate the cost of a run from the token counts in its traces.
+PRICES_PER_MTOK = {
+    "claude-opus-5-5": (4.00, 20.00),
+    "claude-sonnet-5-5": (2.00, 10.00),
+    "claude-haiku-5-5": (0.10, 0.50),  # prompts up to 100K tokens
+}
 
 
 # ------------------------------------------------------------- recordings
@@ -185,6 +196,37 @@ def score_trace(case: dict, events: list[dict]) -> CaseScore:
     return CaseScore(case["id"], case["category"], selection, args_ok, outcome_ok, detail, round(latency, 1))
 
 
+def usage_summary(trace_paths: list[Path], model_name: str) -> dict[str, Any]:
+    """Tokens, model calls, latency and estimated cost, read from the traces alone."""
+    tin = tout = calls = 0
+    model_ms: list[float] = []
+    case_ms: list[float] = []
+    for path in trace_paths:
+        events = read_trace(path)
+        for e in events:
+            if e["event"] == "model_response":
+                calls += 1
+                tin += int((e.get("usage") or {}).get("input_tokens") or 0)
+                tout += int((e.get("usage") or {}).get("output_tokens") or 0)
+                model_ms.append(e.get("latency_ms") or 0.0)
+        start = next((e for e in events if e["event"] == "run_start"), None)
+        end = next((e for e in events if e["event"] == "run_end"), None)
+        if start and end:
+            t0, t1 = datetime.fromisoformat(start["ts"]), datetime.fromisoformat(end["ts"])
+            case_ms.append((t1 - t0).total_seconds() * 1000)
+    out: dict[str, Any] = {
+        "model_calls": calls,
+        "input_tokens": tin,
+        "output_tokens": tout,
+        "median_model_call_ms": round(statistics.median(model_ms), 1) if model_ms else None,
+        "median_case_ms": round(statistics.median(case_ms), 1) if case_ms else None,
+    }
+    price = PRICES_PER_MTOK.get(model_name)
+    if price:
+        out["estimated_cost_usd"] = round(tin / 1e6 * price[0] + tout / 1e6 * price[1], 4)
+    return out
+
+
 # ---------------------------------------------------------------- running
 
 def make_model(provider: str):
@@ -203,7 +245,9 @@ async def run_cases(cases: list[dict], provider: str, backend: str, trace_dir: P
     api = AfricaPEPClient(settings, transport=transport)
     server = build_server(api)
     model = make_model(provider)
+    meta["model"] = model.name
     scores = []
+    paths: list[Path] = []
     trace_dir.mkdir(parents=True, exist_ok=True)
     async with Client(server) as session:
         for case in cases:
@@ -211,7 +255,9 @@ async def run_cases(cases: list[dict], provider: str, backend: str, trace_dir: P
             tracer = Tracer(path, run_id=case["id"])
             await run_agent(case["task"], model, session, tracer)
             scores.append(score_trace(case, read_trace(path)))
+            paths.append(path)
     await api.aclose()
+    meta["usage"] = usage_summary(paths, model.name)
     if isinstance(transport, RecordingTransport):
         meta["api_calls"] = transport.calls
         if record:
@@ -228,7 +274,7 @@ def render_table(scores: list[CaseScore], meta: dict) -> str:
         return "pass" if b else "FAIL"
     n = len(scores)
     lines = [
-        f"Backend: {meta['backend']}. Model: {meta['provider']}. Cases: {n}.",
+        f"Backend: {meta['backend']}. Model: {meta.get('model', meta['provider'])}. Cases: {n}.",
         "",
         "| Case | Category | Tool selection | Arguments | Outcome | Detail |",
         "|---|---|---|---|---|---|",
@@ -253,20 +299,25 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--record", action="store_true", help="with --backend live, overwrite the recording")
     p.add_argument("--delay", type=float, default=1.0, help="seconds between live API calls")
     p.add_argument("--only", nargs="*", help="case ids to run")
+    p.add_argument("--model", help="model name for --provider anthropic or openai (sets ANTHROPIC_MODEL or OPENAI_MODEL)")
     p.add_argument("--out", default=str(ROOT / "evals" / "results"))
     args = p.parse_args(argv)
 
     cases = json.loads(CASES.read_text(encoding="utf-8"))
     if args.only:
         cases = [c for c in cases if c["id"] in set(args.only)]
+    label = args.provider
+    if args.model and args.provider in ("anthropic", "openai"):
+        os.environ["ANTHROPIC_MODEL" if args.provider == "anthropic" else "OPENAI_MODEL"] = args.model
+        label = f"{args.provider}-{args.model}"
     out = Path(args.out)
     started = time.time()
     scores, meta = asyncio.run(run_cases(cases, args.provider, args.backend,
-                                         out / f"traces-{args.backend}-{args.provider}", args.record, args.delay))
+                                         out / f"traces-{args.backend}-{label}", args.record, args.delay))
     table = render_table(scores, meta)
     meta["elapsed_s"] = round(time.time() - started, 1)
-    (out / f"{args.backend}-{args.provider}.md").write_text(table + "\n", encoding="utf-8")
-    (out / f"{args.backend}-{args.provider}.json").write_text(
+    (out / f"{args.backend}-{label}.md").write_text(table + "\n", encoding="utf-8")
+    (out / f"{args.backend}-{label}.json").write_text(
         json.dumps({"meta": meta, "scores": [s.__dict__ | {"passed": s.passed} for s in scores]}, indent=1),
         encoding="utf-8")
     print(table)

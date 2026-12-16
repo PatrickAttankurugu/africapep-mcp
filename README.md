@@ -178,18 +178,37 @@ Each case names the expected tool sequence, the expected arguments (`null` means
 python -m africapep_mcp.evals                          # offline, replays evals/fixtures/api_cassette.json
 python -m africapep_mcp.evals --backend live           # live public API, one request per second
 python -m africapep_mcp.evals --backend live --record  # live, and refresh the recording
-python -m africapep_mcp.evals --provider anthropic     # a real model (paid calls)
+python -m africapep_mcp.evals --provider anthropic --model claude-sonnet-5-5 --backend live   # a real model (paid calls)
 ```
 
-### Results (measured 16 December 2026)
+Each run writes `evals/results/<backend>-<label>.md` and `.json`. The JSON `meta.usage` block holds model calls, input and output tokens, median latencies and, for Claude models, a cost estimate from list prices, all computed from the traces.
 
-No paid model calls were made, so there are no LLM numbers here. The two models below are deterministic stand-ins: `heuristic` parses the request with regular expressions and calls tools as a model would; `naive` screens the whole request text and stops. They test the server, the loop and the scorer. Their scores say nothing about how a language model would do.
+### Results with Claude (measured 16 December 2026)
+
+Both runs used the live public API (read only, one request per second), the system prompt in `loop.py`, adaptive thinking at effort `medium`, and the 17 cases above. Tokens are summed over every model call in the run; cost is estimated from Anthropic list prices (Sonnet 5.5 USD 2 / 10 per million input / output tokens, Haiku 5.5 USD 0.10 / 0.50). Median latency is per case, from `run_start` to `run_end`, so it includes the AfricaPEP calls.
+
+| Model | Date | Tool selection | Arguments | Outcome | All three | Model calls | Input tokens | Output tokens | Est. cost (USD) | Median latency per case | Median per model call |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| claude-sonnet-5-5 | 2026-12-16 | 17/17 | 17/17 | 17/17 | 17/17 | 35 | 110,496 | 10,547 | 0.33 | 8.7 s | 2.0 s |
+| claude-haiku-5-5 | 2026-12-16 | 17/17 | 17/17 | 17/17 | 17/17 | 35 | 110,646 | 13,125 | 0.018 | 8.1 s | 1.7 s |
+
+Per-case tables: `evals/results/live-anthropic-claude-sonnet-5-5.md` and `live-anthropic-claude-haiku-5-5.md`. Full traces (model text, tool calls, tool results, usage, latency; no request headers or keys): `evals/results/traces-live-anthropic-*/`.
+
+What this shows and what it does not:
+
+- Both models chose the right tools, passed the right arguments (ISO codes for "Ivory Coast", titles stripped, the threshold and date of birth passed through) and stopped after the expected number of calls on every case. All 34 runs ended `completed`.
+- The case set no longer separates models: a small model scores the same as a mid-size one at about one eighteenth of the cost. Seventeen cases with clear instructions are a regression check for the server and its tool descriptions, not a benchmark. The harder cases listed under "What I would change" are the next step.
+- One run per model. No repeat runs, so no variance figure.
+
+### Harness checks (stand-in models, measured 16 December 2026)
+
+The two models below are deterministic stand-ins, not language models: `heuristic` parses the request with regular expressions and calls tools as a model would; `naive` screens the whole request text and stops. They test the server, the loop and the scorer, and run free in CI. Their scores say nothing about how a language model would do.
 
 | Run | Backend | API calls | Tool selection | Arguments | Outcome | All three |
 |---|---|---|---|---|---|---|
-| heuristic | live public API | 18 | 17/17 | 17/17 | 17/17 | 17/17 |
-| heuristic | replay of that recording | 0 | 17/17 | 17/17 | 17/17 | 17/17 |
-| naive (negative control) | replay | 0 | 13/17 | 0/17 | 0/17 | 0/17 |
+| heuristic (stand-in) | live public API | 18 | 17/17 | 17/17 | 17/17 | 17/17 |
+| heuristic (stand-in) | replay of that recording | 0 | 17/17 | 17/17 | 17/17 | 17/17 |
+| naive (stand-in, negative control) | replay | 0 | 13/17 | 0/17 | 0/17 | 0/17 |
 
 The naive control's outcome column is 0/17 partly because its requests are not in the recording; the tool selection and argument columns are the meaningful ones for it. Its 13/17 on selection is the share of cases whose only expected call is `screen_name`, which shows why argument checks matter as much as tool choice.
 
@@ -199,6 +218,17 @@ What the live run showed:
 - `screen_name` on the deployed API returns empty `sources` for matches where `get_profile` returns Wikidata sources, and marks every position in a screening result as current. Agents should call `get_profile` before relying on dates or sources.
 
 Per-case tables and the full traces of the live run are in `evals/results/`.
+
+### Client smoke test (16 December 2026)
+
+`scripts/smoke_stdio.py` checks the server the way a client sees it: it starts `python -m africapep_mcp.server` as a subprocess with the official MCP client (`stdio_client` and `ClientSession`), initialises, lists the tools and calls `screen_name` for Paul Kagame with country `RW` against the live public API.
+
+```text
+server: africapep 0.1.0, protocol 2025-11-25
+tools: screen_name, get_profile, search_peps, list_countries
+screen_name: is_error=False, 1 match(es), 2973 ms
+top: wd:Q1231345 Paul Kagame (RW), score 1.0, tier 1
+```
 
 ## Tests
 
@@ -231,7 +261,7 @@ pytest
 
 ## What I would change
 
-- Run the eval with Claude and one open-weight model on the OpenAI-compatible path, and publish those numbers next to the stand-ins. The harness is ready; the runs cost money and were left out of this build.
+- Run one open-weight model on the OpenAI-compatible path and publish it next to the Claude rows.
 - Grow the case set past 17, with harder cases: names in Arabic script, initials only, women listed under a maiden name, and requests that should not trigger a tool at all.
 - Add a batch screening tool once the API's `/screen/batch` route is on the public deployment, and an `exclude_dob_mismatch` option.
 - Return MCP structured output with a declared output schema, so clients can render matches without parsing JSON text.

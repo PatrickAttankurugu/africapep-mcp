@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "backend": "live",
+  "provider": "anthropic",
+  "api_url": "https://api-pep.102-37-18-200.sslip.io",
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "model_calls": 35,
+   "input_tokens": 110646,
+   "output_tokens": 13125,
+   "median_model_call_ms": 1665.2,
+   "median_case_ms": 8129.0,
+   "estimated_cost_usd": 0.0176
+  },
+  "api_calls": 19,
+  "elapsed_s": 190.2
+ },
+ "scores": [
+  {
+   "case_id": "exact-01",
+   "category": "exact match",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "top=John Mahama (GH, 0.8612)",
+   "tool_latency_ms": 6076.1,
+   "passed": true
+  },
+  {
+   "case_id": "exact-02",
+   "category": "exact match",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "top=Paul Kagame (RW, 1.0)",
+   "tool_latency_ms": 2742.0,
+   "passed": true
+  },
+  {
+   "case_id": "title-01",
+   "category": "title stripping",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "top=Cyril Ramaphosa (ZA, 1.0)",
+   "tool_latency_ms": 1295.9,
+   "passed": true
+  },
+  {
+   "case_id": "title-02",
+   "category": "title stripping",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "top=Kwame Nkrumah (GH, 1.0)",
+   "tool_latency_ms": 2004.8,
+   "passed": true
+  },
+  {
+   "case_id": "translit-01",
+   "category": "transliteration",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "top=Muammar Gaddafi (LY, 1.0)",
+   "tool_latency_ms": 2643.5,
+   "passed": true
+  },
+  {
+   "case_id": "translit-02",
+   "category": "spelling variant",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "top=Olusegun Obasanjo (NG, 1.0)",
+   "tool_latency_ms": 1292.9,
+   "passed": true
+  },
+  {
+   "case_id": "translit-03",
+   "category": "accents and country alias",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "top=Alassane Ouattara (CI, 1.0)",
+   "tool_latency_ms": 3240.0,
+   "passed": true
+  },
+  {
+   "case_id": "nomatch-01",
+   "category": "no match",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "0 match(es)",
+   "tool_latency_ms": 18456.2,
+   "passed": true
+  },
+  {
+   "case_id": "nomatch-02",
+   "category": "no match",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "0 match(es)",
+   "tool_latency_ms": 1614.5,
+   "passed": true
+  },
+  {
+   "case_id": "ambig-01",
+   "category": "ambiguous common name",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "10 match(es)",
+   "tool_latency_ms": 2198.9,
+   "passed": true
+  },
+  {
+   "case_id": "ambig-02",
+   "category": "ambiguous common name",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "10 match(es)",
+   "tool_latency_ms": 26165.9,
+   "passed": true
+  },
+  {
+   "case_id": "dob-01",
+   "category": "date of birth mismatch",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "top dob_match=mismatch",
+   "tool_latency_ms": 3432.7,
+   "passed": true
+  },
+  {
+   "case_id": "threshold-01",
+   "category": "argument passing",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "top=Uhuru Kenyatta (KE, 1.0)",
+   "tool_latency_ms": 4566.1,
+   "passed": true
+  },
+  {
+   "case_id": "chain-01",
+   "category": "two-step chain",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "profile='Ellen Johnson Sirleaf'",
+   "tool_latency_ms": 3630.3,
+   "passed": true
+  },
+  {
+   "case_id": "profile-01",
+   "category": "direct lookup",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "profile='Akufo-Addo'",
+   "tool_latency_ms": 6092.0,
+   "passed": true
+  },
+  {
+   "case_id": "search-01",
+   "category": "keyword search",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "31 result(s)",
+   "tool_latency_ms": 4667.8,
+   "passed": true
+  },
+  {
+   "case_id": "coverage-01",
+   "category": "coverage",
+   "tool_selection": true,
+   "arguments": true,
+   "outcome": true,
+   "detail": "54 countries",
+   "tool_latency_ms": 6597.9,
+   "passed": true
+  }
+ ]
+}
